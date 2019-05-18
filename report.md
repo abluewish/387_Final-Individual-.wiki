@@ -21,13 +21,13 @@ By using data from another database, I can use random forest to have several pat
 ### Prototype:
 ![](https://github.com/abluewish/387_Final-Individual-/blob/master/prototype.jpg)
 
-Cost(without a laptop):
-Arduino UNo   -$15
-DC motor      -$3
-220 Ohm and 2k Ohm resistors  -<$1
-two LEDs      -<$1
-fingerprint sensor   -$20
-total         -<$40
+###Cost(without a laptop):
+*** Arduino UNo   -$15
+*** DC motor      -$3
+*** 220 Ohm and 2k Ohm resistors  -<$1
+*** two LEDs      -<$1
+*** fingerprint sensor   -$20
+*** total         -<$40
 
 Demo:
 1. https://www.youtube.com/watch?v=MYYVY93hekc
