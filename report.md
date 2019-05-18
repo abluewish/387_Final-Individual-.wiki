@@ -5,9 +5,11 @@ Treadmill is usually used in gym to help people do running exercise. To help the
 
 
 ## Procedure
-In this project, I use a DC motor to simulate the treadmill because motor is used in treadmill to control the user's running speed. Since the the output voltage of Arduino pin is not enough to make DC motor work, I have to use a transistor in the circuit as an amplifier. This is shown in the next picture.
+In this project, I use a DC motor to simulate the treadmill because motor is used in treadmill to control the user's running speed. Since the the output voltage of Arduino pin is not enough to make DC motor work, I have to use a transistor in the circuit as an amplifier. The circuit is shown in the next picture.
+
  ![](https://github.com/abluewish/387_Final-Individual-/blob/master/image.png)
-PS: When I used the transistor to amplify output voltage, I felt the transistor became very hot. This case also happened when I used amplifier in ECE 448 project. Considering safety reasons, I did not let the program run for a long time. This problem might can be solved by using a microprocessor that can provide larger than 5V voltage.
+
+PS: When I used the transistor to amplify output voltage, I felt the transistor became very hot. This case also happened when I used amplifier in ECE 448 project. Considering safety reasons, I did not let the program run for a long time. This problem might can be solved by using a microprocessor that can supply larger than 5V voltage.
 
 Also, a red led and a green led are used to indicate whether the fingerprint is valid. Two buttons are provided for the user to decide when they start and when they stop.
 
