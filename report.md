@@ -1,5 +1,10 @@
+# Smart Treadmill
+# Zhuo Xu
+## Introduction:
+Treadmill is usually used in gym to help people do running exercise. To help the gym owner to manage things in gym, I design a smart treadmill that can be launched only by people with membership's fingerprint. Also, to let users know better about the performance they did in their exercise and what they should do in the future. The data from the treadmill can be transmitted to computers or laptops to do data processing.
 
 
+## Procedure
 In this project, I used a DC motor to simulate the treadmill because motor is used in treadmill to control the user's running speed. Since the the output voltage of Arduino pin is not enough to make DC motor work so I used a transistor in the circuit as an amplifier. This is shown in the next picture.
  ![](https://github.com/abluewish/387_Final-Individual-/blob/master/image.png)
 
