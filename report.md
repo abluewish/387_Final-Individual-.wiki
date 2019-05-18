@@ -10,8 +10,15 @@ In this project, I used a DC motor to simulate the treadmill because motor is us
 
 Also, a red led and a green led are used to indicate whether the fingerprint is valid. Two buttons are provided for the user to decide when they start and when they stop.
 
-The Adafruit fingerprint sensor is one of crucial part of this project. It is connected to Arduino with four pins. They are Vcc (+5V), GND (ground), pin 2 (TX), and pin 3 (RX). 
+The Adafruit fingerprint sensor is one of crucial parts of this project. It is connected to Arduino with four pins. They are Vcc (+5V), GND (ground), pin 2 (TX), and pin 3 (RX). 
+
+After wiring the circuit, this project went to the next section. In the next section, I focused on how to collect the data from treadmill.
+
+First, processing is used to help me 
 
 ### Prototype:
 ![](https://github.com/abluewish/387_Final-Individual-/blob/master/prototype.jpg)
+
+Demo:
+1. https://www.youtube.com/watch?v=MYYVY93hekc
 
