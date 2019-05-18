@@ -1,7 +1,7 @@
 # Smart Treadmill
 # Zhuo Xu
 ## Introduction:
-Treadmill is usually used in gym to help people do running exercise. To help the gym owner to manage things in gym, I design a smart treadmill that can be launched only by people with membership's fingerprint. Also, to let users know better about the performance they did in their exercise and what they should do in the future. The data from the treadmill can be transmitted to computers or laptops to do data processing.
+Treadmill is usually used in gym to help people do running exercise. To help the gym owner to manage things in gym with lower cost, I design a smart treadmill that can be launched only by people with membership's fingerprint. Also, to let users know better about the performance they did in their exercise and what they should do in the future. The data from the treadmill can be transmitted to computers or laptops to do data processing.
 
 
 ## Procedure
