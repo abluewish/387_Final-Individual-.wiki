@@ -17,7 +17,7 @@ The Adafruit fingerprint sensor is one of crucial parts of this project. It is c
 
 After wiring the circuit, this project can go to the next section. In the next section, I focused more on how to collect the data from treadmill.
 
-An software named processing is used to help me to record information about time and users' running status. The program I wrote with Processing can identify useful information and store in a csv file named "data.csv" which makes data much easier to be further processed by other programming language like Python.
+An software named processing is used to help me to record information about time and users' running status. The program I wrote with Processing can identify useful information and store in a csv file named "data.csv" which makes data much easier to be further processed by other programming language like Python. Given that users' running data are only printed as int in my previous program, in this program, what I need to do is to identify those numbers and get rid of some fingerprint sensor outputs.
 
 By using data from another database, I can use random forest to have several patterns for users' exercise. After training, I can plug in the users' in our gym's data to give a general analyses and suggestions. This part still has some problems because the database I found did not provide enough information.
 
