@@ -5,14 +5,14 @@ Treadmill is usually used in gym to help people do running exercise. To help the
 
 
 ## Procedure
-In this project, I used a DC motor to simulate the treadmill because motor is used in treadmill to control the user's running speed. Since the the output voltage of Arduino pin is not enough to make DC motor work so I used a transistor in the circuit as an amplifier. This is shown in the next picture.
+In this project, I use a DC motor to simulate the treadmill because motor is used in treadmill to control the user's running speed. Since the the output voltage of Arduino pin is not enough to make DC motor work so I use a transistor in the circuit as an amplifier. This is shown in the next picture.
  ![](https://github.com/abluewish/387_Final-Individual-/blob/master/image.png)
 
 Also, a red led and a green led are used to indicate whether the fingerprint is valid. Two buttons are provided for the user to decide when they start and when they stop.
 
 The Adafruit fingerprint sensor is one of crucial parts of this project. It is connected to Arduino with four pins. They are Vcc (+5V), GND (ground), pin 2 (TX), and pin 3 (RX). 
 
-After wiring the circuit, this project went to the next section. In the next section, I focused on how to collect the data from treadmill.
+After wiring the circuit, this project can go to the next section. In the next section, I focused more on how to collect the data from treadmill.
 
 An software named processing is used to help me to record information about time, and users' running status. It will collect them and store in a csv file which make data easier to be further processed by other programming language like Python. 
 
